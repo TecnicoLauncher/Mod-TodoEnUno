@@ -4,7 +4,7 @@ Mod de FOV, luz, GPS, velocímetro, clima y trucos para GTA VI en Suspect, por J
 
 ## [⬇️ Descargar la última versión](https://github.com/TecnicoLauncher/Mod-TodoEnUno/raw/main/Mod-TodoEnUno.zip)
 
-Versión actual: **3.2.14**.
+Versión actual: **3.2.15**.
 
 ## Instalar
 
